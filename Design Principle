@@ -1,2 +1,44 @@
-##SOLID
-1. S = single responsibility Principle = Each class will have single responsibility.
+## SOLID Principles
+
+1. S = Single Responsibility Principle (SRP)
+   - Each class should have only one responsibility (one reason to change).
+   - Example: Separate classes for fetching data, processing data, and displaying data.
+   - Applies to: Classes.
+
+2. O = Open/Closed Principle (OCP)
+   - Classes should be open for extension but closed for modification.
+   - Add new functionality without modifying existing code.
+   - Example: Create a Shape interface (base class) with Triangle, Circle, and Square as derived classes. You can add Trapezium in the future without changing existing code.
+   - Applies to: Classes/APIs.
+
+3. L = Liskov Substitution Principle (LSP)
+   - A derived class should be usable wherever its base class is expected, without breaking functionality.
+   - Example: A Bicycle should not inherit from a Vehicle class if Vehicle has a startEngine() function.
+   - Instead, use separate intermediate classes:
+     - Vehicle → EngineVehicle → Car
+     - Vehicle → NonEngineVehicle → Bicycle
+   - Applies to: Inheritance.
+
+4. I = Interface Segregation Principle (ISP)
+   - Don't force a class to implement interfaces or functions it doesn't need.
+   - Prefer smaller, specific interfaces.
+   - Example: Instead of one Machine interface with PRINT(), FAX(), and SCAN(), create three separate interfaces. A SimplePrinter only implements PRINT().
+   - Applies to: Interfaces.
+
+5. D = Dependency Inversion Principle (DIP)
+   - High-level classes should depend on abstractions (interfaces), not concrete implementations.
+   - Example: A NotificationService should depend on a Notification interface rather than directly depending on Email. You can then plug in Email, SMS, or Fax without changing the service.
+   - Applies to: Dependencies.
+
+## DRY (Don't Repeat Yourself)
+1. Avoid duplicating code or logic. Use utility functions, common methods, or abstraction to avoid repetition.
+
+## KISS (Keep It Simple, Stupid)
+1. Keep the design simple and easy to understand.
+2. Use modular functions, meaningful names, and avoid unnecessary complexity.
+3. Don't try to be overly smart when a simple solution works. :)
+
+## YAGNI (You Aren't Gonna Need It)
+1. Don't implement functionality until it is actually needed.
+2. Avoid unnecessary features, abstractions, and overengineering.
+3. Don't spend time solving problems that may never exist.
