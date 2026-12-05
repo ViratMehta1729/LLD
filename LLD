@@ -1,0 +1,11 @@
+1. LLD is casic code implementation (Class, APIs) of a component/feature in a software solution.
+2. HLD is majorly focus on the overall design of software solution to keep solution scalable, available etc. Majorly focus on blueprint, DB, cache, CDN, loadbalancer, API gateway, services etc
+3. Alwyas ask for requirement
+4. Try to create Flow Digram in english as user/admin -> Find all class entities
+5. create classes and relationship.
+6. Break problem into sub-problems as per flow diagram
+7. Disuss the standard pattern for each sub-problem. Like Paymenent Interface, Booking system, Login system etc
+6. Write sub-componeent code as per focus area (Check with your interviewer) else try to write code for all those sub-component which gets hit while performing basic functionility. Example - Booking a movie.
+8. take care of concurrency.
+9. Use Standard principle and Standard design wherever you can find anaology.
+
